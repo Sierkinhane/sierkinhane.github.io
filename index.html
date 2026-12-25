@@ -1,30 +1,9 @@
 <!DOCTYPE HTML>
-<html>
-  <style type="text/css">
-  p{
-      text-align:justify;  
-  }
-  p i{
-      display:inline-block;
-      width:100%;
-  }
-  @keyframes pulseText {
-    0%   { transform: scale(1); }
-    50%  { transform: scale(1.12); }
-    100% { transform: scale(1); }
-  }
-
-  .pulse-text {
-    font-weight: 450;
-    font-size: 18px;
-    color: purple;
-    margin: 0;
-    display: inline-block;  
-    animation: pulseText 1.2s ease-in-out infinite;
-    transform-origin: center;
-  }
-  </style>
+<html lang="en">
   <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <!-- Google analytics tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-STGLQW4BJX"></script>
     <script>
@@ -36,52 +15,41 @@
 
     <!-- Title -->
     <title>Jinheng Xie - National University of Singapore</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=1000">
     <link rel="icon" type="image/png" href="images/coat_of_arms.png">
-    <!-- Isotope JS -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"></script>
-    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
-
-    <!-- Custom Style -->
-    <link rel="stylesheet" href="style.css">
 
     <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
-    <style>
-      @import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css">
   </head>
 
   <body id="body">
 
     <div id="main">
       <div id="intro">
-        
+        <h1>Jinheng Xie</h1>
+
         <div id="intro-text">
-          <h1>Jinheng Xie</h1>
           <p>
-            I'm Xie Jinheng (Sier Kinhane /ˈsiːər.kɪn.heɪn/), a final-year PhD student at <a href="https://sites.google.com/view/showlab">National University of Singapore</a>, working with Prof. <a href="https://scholar.google.com/citations?user=h1-3lSoAAAAJ&hl">Mike Shou</a>. 
-          
+            I'm Xie Jinheng (Sier Kinhane /ˈsiːər.kɪn.heɪn/), a final-year PhD student at <a href="https://sites.google.com/view/showlab">National University of Singapore</a>, working with Prof. <a href="https://scholar.google.com/citations?user=h1-3lSoAAAAJ&hl">Mike Shou</a>.
+
             I’ve had the privilege of interning at <a href="https://research.google/">Google Research</a>, <a href="https://deepmind.google/">Google DeepMind</a>, <a href="https://www.bytedance.com/en/">ByteDance</a>, and <a href="https://www.tencent.com/">Tencent</a>.
-
-            <br><br>
+          </p>
+          <p>
             My research focuses on unifying multimodal understanding and generation within a unified multimodal architecture. I have developed two native unified multimodal models—<a href="https://github.com/showlab/Show-o">Show-o</a> and <a href="https://github.com/showlab/Show-o">Show-o2</a>—pioneering the integration of autoregressive and diffusion modeling.
+          </p>
+          <p class="profile-links">
+            <a href="https://scholar.google.com/citations?user=smbRMokAAAAJ&hl=en">Google Scholar</a>
+            <a href="https://github.com/Sierkinhane">Github</a>
+            <a href="https://www.linkedin.com/in/jinheng-xie-497a29290/?originalSubdomain=sg">LinkedIn</a>
+            <a href="https://x.com/Sierkinhane1">Twitter</a>
+          </p>
+          <p class="email"><span>sierkinhane at gmail dot com</span> / <span>jinheng at u dot nus dot edu</span></p>
 
-            <br><br>
-            <a href="https://scholar.google.com/citations?user=smbRMokAAAAJ&hl=en">Google Scholar</a>&nbsp;&nbsp;&nbsp;&nbsp;
-            <a href="https://github.com/Sierkinhane">Github</a>&nbsp;&nbsp;&nbsp;&nbsp;
-            <a href="https://www.linkedin.com/in/jinheng-xie-497a29290/?originalSubdomain=sg">LinkedIn</a>&nbsp;&nbsp;&nbsp;&nbsp;
-            <a href="https://x.com/Sierkinhane1">Twitter</a>&nbsp;&nbsp;&nbsp;&nbsp;
-            <br>
-            sierkinhane at gmail dot com / jinheng at u dot nus dot edu
-
-            
-
-<!--             Prior to my PhD, I dedicated three years to exploring label-efficient learning for scene understanding, focusing on weakly-supervised object localization and semantic segmentation. In my first year of PhD journey, I delved into visual prompt learning and effective controllable image synthesis. Currently, I’m concentrating on unifying multimodal understanding and generation within a native unified multimodal model. I have trained two unified multimodal models, <a href="https://github.com/showlab/Show-o">Show-o</a> and  <a href="https://github.com/showlab/Show-o">Show-o2</a>, with trainable parameters up to 7 billion and utilizing billion-scale datasets.
+          <!--             Prior to my PhD, I dedicated three years to exploring label-efficient learning for scene understanding, focusing on weakly-supervised object localization and semantic segmentation. In my first year of PhD journey, I delved into visual prompt learning and effective controllable image synthesis. Currently, I’m concentrating on unifying multimodal understanding and generation within a native unified multimodal model. I have trained two unified multimodal models, <a href="https://github.com/showlab/Show-o">Show-o</a> and  <a href="https://github.com/showlab/Show-o">Show-o2</a>, with trainable parameters up to 7 billion and utilizing billion-scale datasets.
             I’m Jinheng Xie (Sier Kinhane /ˈsiːər.kɪn.heɪn/), a third-year PhD student at Show Lab, National University of Singapore, advised by Prof. Mike Shou.
 
             I’ve had the privilege of interning at Google Research, Google DeepMind, ByteDance, and Tencent.
@@ -92,13 +60,11 @@
 
             <br><br>
             sierkinhane at gmail dot com / jinheng at u dot nus dot edu -->
-            <br><br>
-          </p>
         </div>
+
         <div id="intro-image">
-          <img src="images/selfie_at_golden_gate.jpg" class="img-default" alt="Jinheng Xie at the Golden Gate Bridge">
-          <img src="images/selfie_at_golden_gate.jpg" class="img-hover" alt="" aria-hidden="true">
-        </div> 
+          <img src="images/selfie_at_golden_gate_960.jpg" alt="Jinheng Xie at the Golden Gate Bridge">
+        </div>
       </div>
 
       <!-- <p style="font-weight:450; font-size:16px; color:purple; margin:0;">
@@ -115,16 +81,14 @@
         <button class="button" data-filter=".musics">Music</button>
       </div>
 
+      <!-- One .list-item per tab; the script below shows the one matching the selected button. -->
       <div class="grid">
 
         <!-- Highlights -->
         <!-- <div class="list-item highlight description" data-category="highlight">
           Some recent updates from our research:
         </div> -->
-
-        <!-- Preview Videos -->
-
-        <div class="list-item highlight description" data-category="highlight", style="line-height: 1.2">
+        <div class="list-item highlight" data-category="highlight">
           <p class="date">2026/12</p>  One paper has been accepted to ICLR 2027 <br/>
           <p class="date">2026/11</p>  Thrilled to receive the <a href="https://blog.google/company-news/outreach-and-initiatives/google-org/phd-fellows-2026/">2026 Google PhD Fellowship</a>! <br/>
           <p class="date">2026/09</p>  Successfully co-organized the <a href="https://mllm-mucg.github.io/ECCV2026/">2nd Workshop on Multimodal Large Language Models for Unified Comprehension and Generation (MUCG)</a> at ECCV 2026 <br/>
@@ -132,14 +96,14 @@
           <p class="date">2026/06</p>  One paper has been accepted to ECCV 2026 <br/>
           <!-- <p class="date">2025/12</p>  I will be joining Google in New York City as an intern in 2026. <br/> -->
           <p class="date">2026/01</p>
-          Joined 
+          Joined
           <span style="font-weight: bold;">
             <span style="color:#4285F4;">G</span><span style="color:#EA4335;">o</span><span style="color:#FBBC05;">o</span><span style="color:#4285F4;">g</span><span style="color:#34A853;">l</span><span style="color:#EA4335;">e</span>
           </span>
           as an intern
           <br/>
           <!-- <p class="date">2025/12</p>
-          I will be joining 
+          I will be joining
           <span style="font-weight: bold;">
             <span style="color:#4285F4;">G</span><span style="color:#EA4335;">o</span><span style="color:#FBBC05;">o</span><span style="color:#4285F4;">g</span><span style="color:#34A853;">l</span><span style="color:#EA4335;">e</span>
           </span>
@@ -174,243 +138,146 @@
           <p class="date">2022/03</p>  Three papers got accepted to CVPR 2022 <br/>
           <p class="date">2021/09</p>  Received China National Scholarship <br/>
           <p class="date">2021/07</p>  One paper got accepted to ICCV 2021 <br/>
-          
         </div>
-        
 
         <!-- Publications -->
-        <div class="list-item publication description" data-category="publication" style="line-height: 1.2">
-          <div style="font-weight: 500; color: #49bf99; margin-bottom: 0.75em;">Pinned News</div>
-          <p class="date">2026/11</p>  Thrilled to receive the <a href="https://blog.google/company-news/outreach-and-initiatives/google-org/phd-fellows-2026/">2026 Google PhD Fellowship</a>! <br/>
-          <p class="date">2026/09</p>  One paper has been accepted to TPAMI 2026 <br/>
-          <p class="date">2026/01</p>  Joined
-          <span style="font-weight: bold;">
-            <span style="color:#4285F4;">G</span><span style="color:#EA4335;">o</span><span style="color:#FBBC05;">o</span><span style="color:#4285F4;">g</span><span style="color:#34A853;">l</span><span style="color:#EA4335;">e</span>
-          </span>
-          as an intern <br/>
-          <p class="date">2025/09</p>  <a href="https://github.com/showlab/Show-o">Show-o2</a> has been accepted to NeurIPS 2025 <br/>
-          <p class="date">2025/01</p>  <a href="https://github.com/showlab/Show-o">Show-o</a> has been accepted to ICLR 2025 <br/>
-        </div>
+        <div class="list-item publication" data-category="publication">
 
-        <!--<div class="list-item publication previews" data-category="publication">-->
+          <div class="pinned">
+            <h2>Pinned News</h2>
+            <p class="date">2026/11</p>  Thrilled to receive the <a href="https://blog.google/company-news/outreach-and-initiatives/google-org/phd-fellows-2026/">2026 Google PhD Fellowship</a>! <br/>
+            <p class="date">2026/09</p>  One paper has been accepted to TPAMI 2026 <br/>
+            <p class="date">2026/01</p>  Joined
+            <span style="font-weight: bold;">
+              <span style="color:#4285F4;">G</span><span style="color:#EA4335;">o</span><span style="color:#FBBC05;">o</span><span style="color:#4285F4;">g</span><span style="color:#34A853;">l</span><span style="color:#EA4335;">e</span>
+            </span>
+            as an intern <br/>
+            <p class="date">2025/09</p>  <a href="https://github.com/showlab/Show-o">Show-o2</a> has been accepted to NeurIPS 2025 <br/>
+            <p class="date">2025/01</p>  <a href="https://github.com/showlab/Show-o">Show-o</a> has been accepted to ICLR 2025 <br/>
+          </div>
+
+          <!-- Preview Videos -->
+          <!--<div class="list-item publication previews" data-category="publication">-->
           <!--<a href=""><video class="preview1" playsinline="" muted="" autoplay="" loop=""><source src="images/mrbean.mp4" type="video/mp4"></video></a>-->
           <!-- <a href=""><video class="preview2" playsinline="" muted="false" autoplay="" loop=""><source src="images/zhouchu.mp4" type="video/mp4"></video></a> -->
           <!-- <a href=""><video class="preview3" playsinline="" muted="" autoplay="" loop=""><source src="images/.mp4" type="video/mp4"></video></a> -->
         <!--</div>-->
-        <div class="list-item publication description" data-category="publication"><font color="49bf9"><i>&#9733; 2026 &#9733;</i></font> </div>
 
-        <div class="list-item publication" data-category="publication">
-          <div class="project-description">
-          <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=smbRMokAAAAJ&amp;sortby=pubdate&amp;citation_for_view=smbRMokAAAAJ:l7t_Zn2s7bgC">Learning Long-form Movie Prior via Large Language Models</a></h3>
-          <p>
-            Jinheng Xie, Jiajun Feng, Mike Zheng Shou
-            <br>
-            <i>IEEE Transactions on Pattern Analysis and Machine Intelligence (<b>TPAMI</b>), 2026</i><br>
-              <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=smbRMokAAAAJ&amp;sortby=pubdate&amp;citation_for_view=smbRMokAAAAJ:l7t_Zn2s7bgC">PDF</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://github.com/showlab/Long-form-Video-Prior">Code</a>
-          </p>
+          <h2 class="pub-year">2026</h2>
+
+          <div class="pub">
+            <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=smbRMokAAAAJ&amp;sortby=pubdate&amp;citation_for_view=smbRMokAAAAJ:l7t_Zn2s7bgC">Learning Long-form Movie Prior via Large Language Models</a></h3>
+            <p class="authors"><b>Jinheng Xie</b>, Jiajun Feng, Mike Zheng Shou</p>
+            <p class="venue">IEEE Transactions on Pattern Analysis and Machine Intelligence (<b>TPAMI</b>), 2026</p>
+            <p class="links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=smbRMokAAAAJ&amp;sortby=pubdate&amp;citation_for_view=smbRMokAAAAJ:l7t_Zn2s7bgC">PDF</a> <a href="https://github.com/showlab/Long-form-Video-Prior">Code</a></p>
           </div>
+
+          <h2 class="pub-year">2025</h2>
+
+          <div class="pub">
+            <h3><a href="https://arxiv.org/abs/2506.15564">Show-o2: Improved Native Unified Multimodal Models</a></h3>
+            <p class="authors"><b>Jinheng Xie</b>, Zhenheng Yang, Mike Zheng Shou</p>
+            <p class="venue">Thirty-ninth Conference on Neural Information Processing Systems (<b>NeurIPS</b>), 2025</p>
+            <p class="note">Show-o series GitHub repository has received 2K stars</p>
+            <p class="links"><a href="https://arxiv.org/abs/2506.15564">PDF</a> <a href="https://github.com/showlab/Show-o/tree/main/show-o2">Code</a></p>
+          </div>
+
+          <div class="pub">
+            <h3><a href="https://openreview.net/pdf?id=o6Ynz6OIQ6">Show-o: One Single Transformer to Unify Multimodal Understanding and Generation</a></h3>
+            <p class="authors"><b>Jinheng Xie</b>, Weijia Mao, Zechen Bai, David Junhao Zhang, Weihao Wang, Kevin Qinghong Lin, Yuchao Gu, Zhijie Chen, Zhenheng Yang, Mike Zheng Shou</p>
+            <p class="venue">International Conference on Learning Representations (<b>ICLR</b>), 2025</p>
+            <p class="note"><a href="https://www.paperdigest.org/2025/09/most-influential-iclr-papers-2025-09-version/">Most Influential ICLR Papers #4</a></p>
+            <p class="note">Show-o series GitHub repository has received 2K stars</p>
+            <p class="note">Featured in MIT course <a href="https://mit-6s978.github.io/schedule.html" target="_blank">"6.S978: Deep Generative Models"</a> reading list</p>
+            <p class="note">PREMIA Best Student Paper Award 2025</p>
+            <p class="links"><a href="https://openreview.net/pdf?id=o6Ynz6OIQ6">PDF</a> <a href="https://github.com/showlab/Show-o">Code</a></p>
+          </div>
+
+          <div class="pub">
+            <h3><a href="https://link.springer.com/article/10.1007/s11263-025-02442-2">CLIMS++: Cross Language Image Matching with Automatic Context Discovery for Weakly Supervised Semantic Segmentation</a></h3>
+            <p class="authors"><b>Jinheng Xie</b><sup>*</sup>, Songhe Deng<sup>*</sup>, Xianxu Hou, Zhaochuan Luo, Linlin Shen, Yawen Huang, Yefeng Zheng, Mike Zheng Shou</p>
+            <p class="venue">International Journal of Computer Vision (<b>IJCV</b>), 2025</p>
+            <p class="links"><a href="https://link.springer.com/article/10.1007/s11263-025-02442-2">PDF</a></p>
+          </div>
+
+          <div class="pub">
+            <h3><a href="https://arxiv.org/abs/2404.02747">Faster Diffusion via Temporal Attention Decomposition</a></h3>
+            <p class="authors">Haozhe Liu<sup>*</sup>, Wentian Zhang<sup>*</sup>, <b>Jinheng Xie</b><sup>*</sup>, Francesco Faccio, Mengmeng Xu, Tao Xiang, Mike Zheng Shou, Juan-Manuel Perez-Rua, Jürgen Schmidhuber</p>
+            <p class="venue">Transactions on Machine Learning Research (<b>TMLR</b>), 2025</p>
+            <p class="venue">International Conference on Learning Representations (<b>ICLR</b>), 2026</p>
+            <p class="note">GitHub repository has received 400+ stars</p>
+            <p class="links"><a href="https://arxiv.org/abs/2404.02747">PDF</a> <a href="https://github.com/HaozheLiu-ST/T-GATE">Code</a></p>
+          </div>
+
+          <h2 class="pub-year">2024</h2>
+
+          <div class="pub">
+            <h3><a href="https://arxiv.org/abs/2404.02747">Cross-Attention Makes Inference Cumbersome in Text-to-Image Diffusion Models</a></h3>
+            <p class="authors">Wentian Zhang<sup>*</sup>, Haozhe Liu<sup>*</sup>, <b>Jinheng Xie</b><sup>*</sup>, Francesco Faccio, Mike Zheng Shou, Jürgen Schmidhuber</p>
+            <p class="venue">arXiv preprint arXiv:2404.02747</p>
+            <p class="links"><a href="https://arxiv.org/abs/2404.02747">PDF</a> <a href="https://github.com/HaozheLiu-ST/T-GATE">Code</a></p>
+          </div>
+
+          <div class="pub">
+            <h3><a href="">Tune-An-Ellipse: CLIP Has Potential to Find What You Want</a></h3>
+            <p class="authors"><b>Jinheng Xie</b>, Songhe Deng, Bing Li, Haozhe Liu, Yawen Huang, Yefeng Zheng, Jürgen Schmidhuber, Bernard Ghanem, Linlin Shen, Mike Zheng Shou</p>
+            <p class="venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2024</p>
+            <p class="note">Highlight (Acceptance Rate 2.8%)</p>
+            <p class="links"><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Xie_Tune-An-Ellipse_CLIP_Has_Potential_to_Find_What_You_Want_CVPR_2024_paper.pdf">PDF</a> <a href="https://github.com/showlab/Tune-An-Ellipse">Code</a></p>
+          </div>
+
+          <h2 class="pub-year">2023</h2>
+
+          <div class="pub">
+            <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2023/file/df4f6e43446b1ee29c5a33d32c279f83-Paper-Conference.pdf">Learning Visual Prior via Generative Pre-Training</a></h3>
+            <p class="authors"><b>Jinheng Xie</b>, Kai Ye, Yudong Li, Yuexiang Li, Kevin Qinghong Lin, Yefeng Zheng, Linlin Shen, Mike Zheng Shou</p>
+            <p class="venue">Thirty-seventh Conference on Neural Information Processing Systems (<b>NeurIPS</b>), 2023</p>
+            <p class="links"><a href="https://sierkinhane.github.io/visor-gpt/">Webpage</a> <a href="https://proceedings.neurips.cc/paper_files/paper/2023/file/df4f6e43446b1ee29c5a33d32c279f83-Paper-Conference.pdf">PDF</a> <a href="https://github.com/Sierkinhane/VisorGPT">Code</a></p>
+          </div>
+
+          <div class="pub">
+            <h3><a href="https://arxiv.org/abs/2307.10816">BoxDiff: Text-to-Image Synthesis with Training-Free Box-Constrained Diffusion</a></h3>
+            <p class="authors"><b>Jinheng Xie</b>, Yuexiang Li, Yawen Huang, Haozhe Liu, Wentian Zhang, Yefeng Zheng, Mike Zheng Shou</p>
+            <p class="venue">IEEE/CVF International Conference on Computer Vision (<b>ICCV</b>), 2023</p>
+            <p class="note">GitHub repository has received approximately 300 stars</p>
+            <p class="links"><a href="https://arxiv.org/abs/2307.10816">PDF</a> <a href="https://github.com/Sierkinhane/BoxDiff">Code</a></p>
+          </div>
+
+          <h2 class="pub-year">2022</h2>
+
+          <div class="pub">
+            <h3><a href="https://arxiv.org/abs/2210.14783">Decoupled Mixup for Out-of-Distribution Visual Recognition</a></h3>
+            <p class="authors">Haozhe Liu<sup>*</sup>, Wentian Zhang<sup>*</sup>, <b>Jinheng Xie</b><sup>*</sup>, Haoqian Wu, Bing Li, Ziqi Zhang, Yuexiang Li, Yawen Huang, Bernard Ghanem, Yefeng Zheng</p>
+            <p class="venue">European Conference on Computer Vision Workshop (<b>ECCVW</b>), 2022</p>
+            <p class="links"><a href="https://arxiv.org/abs/2210.14783">PDF</a> <a href="https://github.com/HaozheLiu-ST/NICOChallenge-OOD-Classification">Code</a></p>
+          </div>
+
+          <div class="pub">
+            <h3><a href="https://arxiv.org/abs/2203.02668">CLIMS: Cross Language Image Matching for Weakly Supervised Semantic Segmentation</a></h3>
+            <p class="authors"><b>Jinheng Xie</b>, Xianxu Hou, Kai Ye, Linlin Shen</p>
+            <p class="venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2022</p>
+            <p class="links"><a href="https://arxiv.org/abs/2203.02668">PDF</a> <a href="https://github.com/CVI-SZU/CLIMS">Code</a></p>
+          </div>
+
+          <div class="pub">
+            <h3><a href="https://arxiv.org/abs/2203.13505">C2AM: Contrastive Learning of Class-agnostic Activation Map for Weakly Supervised Object Localization and Semantic Segmentation</a></h3>
+            <p class="authors"><b>Jinheng Xie</b>, Jianfeng Xiang, Junliang Chen, Xianxu Hou, Xiaodong Zhao, Linlin Shen</p>
+            <p class="venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2022</p>
+            <p class="note">200 GitHub stars</p>
+            <p class="links"><a href="https://arxiv.org/abs/2203.13505">PDF</a> <a href="https://github.com/CVI-SZU/CCAM">Code</a></p>
+          </div>
+
+          <div class="pub">
+            <h3><a href="https://arxiv.org/abs/2110.05741">Online Refinement of Low-level Feature Based Activation Map for Weakly Supervised Object Localization</a></h3>
+            <p class="authors"><b>Jinheng Xie</b>, Cheng Luo, Xiangping Zhu, Ziqi Jin, Weizeng Lu, Linlin Shen</p>
+            <p class="venue">IEEE/CVF International Conference on Computer Vision (<b>ICCV</b>), 2021</p>
+            <p class="links"><a href="https://arxiv.org/abs/2110.05741">PDF</a> <a href="https://github.com/Sierkinhane/ORNet">Code</a></p>
+          </div>
+
         </div>
 
-        <div class="list-item publication description" data-category="publication"><font color="49bf9"><i>&#9733; 2025 &#9733;</i></font> </div>
-
-         <div class="list-item publication" data-category="publication">
-          <div class="project-description">
-          <h3><a href="https://arxiv.org/abs/2506.15564">Show-o2: Improved Native Unified Multimodal Models</a></h3>
-          <p>
-            Jinheng Xie,  Zhenheng Yang,  Mike Zheng Shou
-            <br>
-            <i>Thirty-ninth Conference on Neural Information Processing Systems (<b>NeurIPS</b>), 2025</i><br>
-            <i><span style="color:red;">Show-o series GitHub repository has received 2K stars</span></i>
-              <a href="https://arxiv.org/abs/2506.15564">PDF</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://github.com/showlab/Show-o/tree/main/show-o2">Code</a>
-          </p>
-          </div>
-        </div>
-        
-        <div class="list-item publication" data-category="publication">
-          <!-- <a href="http://apc.cs.princeton.edu/" class="thumbnail"><img src="images/visorgpt_title.png" alt="" /></a> -->
-          <div class="project-description">
-          <h3><a href="https://openreview.net/pdf?id=o6Ynz6OIQ6">Show-o: One Single Transformer to Unify Multimodal Understanding and Generation</a></h3>
-          <p>
-            Jinheng Xie, Weijia Mao, Zechen Bai, David Junhao Zhang, Weihao Wang,  Kevin Qinghong Lin,  Yuchao Gu, Zhijie Chen,  Zhenheng Yang,  Mike Zheng Shou
-            <br>
-            <i>International Conference on Learning Representations (<b>ICLR</b>), 2025</i><br>
-            <i><a href="https://www.paperdigest.org/2025/09/most-influential-iclr-papers-2025-09-version/" style="color:red;">
-            Most Influential ICLR Papers #4
-            </a></i>
-            <i><span style="color:red;">Show-o series GitHub repository has received 2K stars</span></i>
-            <i>
-            <span style="color:red;">
-              Featured in MIT course 
-              <a href="https://mit-6s978.github.io/schedule.html" target="_blank" style="color:red;">
-                "6.S978: Deep Generative Models"
-              </a> 
-              reading list
-            </span>
-            </i>
-            <i><span style="color:red;">PREMIA Best Student Paper Award 2025</span></i>
-              <a href="https://openreview.net/pdf?id=o6Ynz6OIQ6">PDF</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://github.com/showlab/Show-o">Code</a>
-          </p>
-          </div>
-        </div>
-
-        <div class="list-item publication" data-category="publication">
-          <!-- <a href="http://apc.cs.princeton.edu/" class="thumbnail"><img src="images/visorgpt_title.png" alt="" /></a> -->
-          <div class="project-description">
-          <h3><a href="https://link.springer.com/article/10.1007/s11263-025-02442-2">CLIMS++: Cross Language Image Matching with Automatic Context Discovery for Weakly Supervised Semantic Segmentation</a></h3>
-          <p>
-            Jinheng Xie<sup>*</sup>, Songhe Deng<sup>*</sup>, Xianxu Hou, Zhaochuan Luo, Linlin Shen, Yawen Huang,  Yefeng Zheng,  Mike Zheng Shou
-            <br>
-            <i>International Journal of Computer Vision (<b>IJCV</b>), 2025</i><br>
-              <a href="https://link.springer.com/article/10.1007/s11263-025-02442-2">PDF</a>&nbsp;&nbsp;
-              <!-- <a href="https://github.com/showlab/Show-o">Code</a> -->
-          </p>
-          </div>
-        </div>
-
-        <div class="list-item publication" data-category="publication">
-          <!-- <a href="http://apc.cs.princeton.edu/" class="thumbnail"><img src="images/visorgpt_title.png" alt="" /></a> -->
-          <div class="project-description">
-          <h3><a href="https://arxiv.org/abs/2404.02747">Faster Diffusion via Temporal Attention Decomposition</a></h3>
-          <p>
-            Haozhe Liu<sup>*</sup>, Wentian Zhang<sup>*</sup>, Jinheng Xie<sup>*</sup>, Francesco Faccio, Mengmeng Xu, Tao Xiang, Mike Zheng Shou, Juan-Manuel Perez-Rua, Jürgen Schmidhuber
-            <br>
-            <i>Transactions on Machine Learning Research (<b>TMLR</b>), 2025</i><br>
-            <i>International Conference on Learning Representations (<b>ICLR</b>), 2026</i><br>
-            <i><span style="color:red;">GitHub repository has received 400+ stars</span></i>
-              <a href="https://arxiv.org/abs/2404.02747">PDF</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://github.com/HaozheLiu-ST/T-GATE">Code</a>
-          </p>
-          </div>
-        </div>
-
-        <div class="list-item publication description" data-category="publication"><font color="49bf9"><i>&#9733; 2024 &#9733;</i></font> </div>
-        <div class="list-item publication" data-category="publication">
-          <!-- <a href="http://apc.cs.princeton.edu/" class="thumbnail"><img src="images/visorgpt_title.png" alt="" /></a> -->
-          <div class="project-description">
-          <h3><a href="https://arxiv.org/abs/2404.02747">Cross-Attention Makes Inference Cumbersome in Text-to-Image Diffusion Models</a></h3>
-          <p>
-            Wentian Zhang<sup>*</sup>, Haozhe Liu<sup>*</sup>, Jinheng Xie<sup>*</sup>, Francesco Faccio, Mike Zheng Shou, Jürgen Schmidhuber
-            <br>
-            <i>arXiv preprint arXiv:2404.02747</i><br>
-              <a href="https://arxiv.org/abs/2404.02747">PDF</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://github.com/HaozheLiu-ST/T-GATE">Code</a>
-          </p>
-          </div>
-        </div>
-
-        <div class="list-item publication" data-category="publication">
-          <!-- <a href="http://apc.cs.princeton.edu/" class="thumbnail"><img src="images/visorgpt_title.png" alt="" /></a> -->
-          <div class="project-description">
-          <h3><a href="">Tune-An-Ellipse: CLIP Has Potential to Find What You Want</a></h3>
-          <p>
-            Jinheng Xie, Songhe Deng, Bing Li, Haozhe Liu, Yawen Huang, Yefeng Zheng, Jürgen Schmidhuber, Bernard Ghanem, Linlin Shen, Mike Zheng Shou
-            <br>
-            <i>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2024</i>
-             <i><span style="color:red;">Highlight (Acceptance Rate 2.8%)</span></i>
-            <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Xie_Tune-An-Ellipse_CLIP_Has_Potential_to_Find_What_You_Want_CVPR_2024_paper.pdf">PDF</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://github.com/showlab/Tune-An-Ellipse">Code</a>
-          </p>
-          </div>
-        </div>
-
-        <div class="list-item publication description" data-category="publication"><font color="49bf9"><i>&#9733; 2023 &#9733;</i></font> </div>
-        <div class="list-item publication" data-category="publication">
-          <!-- <a href="http://apc.cs.princeton.edu/" class="thumbnail"><img src="images/visorgpt_title.png" alt="" /></a> -->
-          <div class="project-description">
-          <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2023/file/df4f6e43446b1ee29c5a33d32c279f83-Paper-Conference.pdf">Learning Visual Prior via Generative Pre-Training</a></h3>
-          <p>
-            Jinheng Xie, Kai Ye, Yudong Li, Yuexiang Li, Kevin Qinghong Lin, Yefeng Zheng, Linlin Shen, Mike Zheng Shou
-            <br>
-            <i>Thirty-seventh Conference on Neural Information Processing Systems (<b>NeurIPS</b>), 2023</i><br>
-              <a href="https://sierkinhane.github.io/visor-gpt/">Webpage</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://proceedings.neurips.cc/paper_files/paper/2023/file/df4f6e43446b1ee29c5a33d32c279f83-Paper-Conference.pdf">PDF</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://github.com/Sierkinhane/VisorGPT">Code</a>
-          </p>
-          </div>
-        </div>
-
-        <div class="list-item publication" data-category="publication">
-
-          <!-- <a href="http://apc.cs.princeton.edu/" class="thumbnail"><img src="images/visorgpt_title.png" alt="" /></a> -->
-          <div class="project-description">
-          <h3><a href="https://arxiv.org/abs/2307.10816">BoxDiff: Text-to-Image Synthesis with Training-Free Box-Constrained Diffusion</a></h3>
-          <p>
-            Jinheng Xie, Yuexiang Li, Yawen Huang, Haozhe Liu, Wentian Zhang, Yefeng Zheng, Mike Zheng Shou
-            <br>
-            <i>IEEE/CVF International Conference on Computer Vision (<b>ICCV</b>), 2023</i><br>
-            <i><span style="color:red;">GitHub repository has received approximately 300 stars</span></i>
-              <a href="https://arxiv.org/abs/2307.10816">PDF</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://github.com/Sierkinhane/BoxDiff">Code</a>
-          </p>
-          </div>
-        </div>
-
-        <div class="list-item publication description" data-category="publication"><font color="49bf9"><i>&#9733; 2022 &#9733;</i></font> </div>
-        <div class="list-item publication" data-category="publication">
-          <!-- <a href="http://apc.cs.princeton.edu/" class="thumbnail"><img src="images/visorgpt_title.png" alt="" /></a> -->
-          <div class="project-description">
-          <h3><a href="https://arxiv.org/abs/2210.14783">Decoupled Mixup for Out-of-Distribution Visual Recognition</a></h3>
-          <p>
-            Haozhe Liu<sup>*</sup>, Wentian Zhang<sup>*</sup>, Jinheng Xie<sup>*</sup>, Haoqian Wu, Bing Li, Ziqi Zhang, Yuexiang Li, Yawen Huang, Bernard Ghanem, Yefeng Zheng
-            <br>
-            <i>European Conference on Computer Vision Workshop (<b>ECCVW</b>), 2022</i><br>
-              <a href="https://arxiv.org/abs/2210.14783">PDF</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://github.com/HaozheLiu-ST/NICOChallenge-OOD-Classification">Code</a>
-          </p>
-          </div>
-        </div>
-
-        <div class="list-item publication" data-category="publication">
-          <!-- <a href="http://apc.cs.princeton.edu/" class="thumbnail"><img src="images/visorgpt_title.png" alt="" /></a> -->
-          <div class="project-description">
-          <h3><a href="https://arxiv.org/abs/2203.02668">CLIMS: Cross Language Image Matching for Weakly Supervised Semantic Segmentation</a></h3>
-          <p>
-            Jinheng Xie, Xianxu Hou, Kai Ye, Linlin Shen
-            <br>
-            <i>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2022</i><br>
-              <a href="https://arxiv.org/abs/2203.02668">PDF</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://github.com/CVI-SZU/CLIMS">Code</a>
-          </p>
-          </div>
-        </div>
-
-        <div class="list-item publication" data-category="publication">
-          <!-- <a href="http://apc.cs.princeton.edu/" class="thumbnail"><img src="images/visorgpt_title.png" alt="" /></a> -->
-          <div class="project-description">
-          <h3><a href="https://arxiv.org/abs/2203.13505">C2AM: Contrastive Learning of Class-agnostic Activation Map for Weakly Supervised Object Localization and Semantic Segmentation</a></h3>
-          <p>
-            Jinheng Xie, Jianfeng Xiang, Junliang Chen, Xianxu Hou, Xiaodong Zhao, Linlin Shen
-            <br>
-            <i>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2022</i><br>
-            <i><span style="color:red;">200 GitHub stars</span></i>
-              <a href="https://arxiv.org/abs/2203.13505">PDF</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://github.com/CVI-SZU/CCAM">Code</a>
-          </p>
-          </div>
-        </div>
-
-        <div class="list-item publication" data-category="publication">
-          <!-- <a href="http://apc.cs.princeton.edu/" class="thumbnail"><img src="images/visorgpt_title.png" alt="" /></a> -->
-          <div class="project-description">
-          <h3><a href="https://arxiv.org/abs/2110.05741">Online Refinement of Low-level Feature Based Activation Map for Weakly Supervised Object Localization</a></h3>
-          <p>
-            Jinheng Xie, Cheng Luo, Xiangping Zhu, Ziqi Jin, Weizeng Lu, Linlin Shen
-            <br>
-            <i>IEEE/CVF International Conference on Computer Vision (<b>ICCV</b>), 2021</i><br>
-              <a href="https://arxiv.org/abs/2110.05741">PDF</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
-              <a href="https://github.com/Sierkinhane/ORNet">Code</a>
-          </p>
-          </div>
-        </div>
-
-        
-        
         <!-- Awards -->
-        <div class="list-item awards" data-category="awards", style="line-height: 1.2;">
-          
+        <div class="list-item awards" data-category="awards">
           <p class="year">2026</p> <a href="https://blog.google/company-news/outreach-and-initiatives/google-org/phd-fellows-2026/">Google PhD Fellowship</a> (<a href="https://cde.nus.edu.sg/ece/news/nus-ece-phd-candidate-jinheng-xie-receives-2026-google-phd-fellowship/">NUS ECE News</a>, <a href="https://cde.nus.edu.sg/deans-message-112026-student-achievements-student-life/">CDE Dean's Message</a>) <br/>
           <p class="year">2025</p> PREMIA Best Student Paper Award (Excellence) <br/>
           <p class="year">2023</p> Show Lab Annual Award (4,000 SGD) <br/>
@@ -420,164 +287,59 @@
           <p class="year">2021</p> China National Scholarship (Rate <= 0.02%) <br/>
           <p class="year">2021</p> Excellent Academic Scholarship, First Class <br/>
         </div>
-      
+
         <!-- Collaborators -->
-        <div class="list-item coll" data-category="coll", style="line-height: 2;">
-          <a href="https://about.google/"><img src='images/seasonal-holidays-google-law.gif' width="250"/><a/><br/>
-          <a href="https://www.tencent.com/en-us/"><img src='images/tencent.png' width="250"/><a/><br/>
-          <a href="https://open.youtu.qq.com/#/open"><img src='images/tencent_youtulab.png' width="250"/><a/><br/>
-          <a href="https://cemse.kaust.edu.sa/ai"><img src='images/kaust_icon.png' width="250"/><a/><br/>
-          <a href=""><img src='images/TikTok.png' width="250"/><a/><br/>
-          <a href=""><img src='images/bytedance.png' width="250"/><a/><br/>
+        <div class="list-item coll" data-category="coll">
+          <a href="https://about.google/"><img src="images/seasonal-holidays-google-law.gif" width="150" alt="Google"></a>
+          <a href="https://www.tencent.com/en-us/"><img src="images/tencent.png" width="215" alt="Tencent"></a>
+          <a href="https://open.youtu.qq.com/#/open"><img src="images/tencent_youtulab.png" width="165" alt="Tencent YouTu Lab"></a>
+          <a href="https://cemse.kaust.edu.sa/ai"><img src="images/kaust_icon.png" width="165" alt="King Abdullah University of Science and Technology"></a>
+          <span><img src="images/TikTok.png" width="215" alt="TikTok"></span>
+          <span><img src="images/bytedance.png" width="195" alt="ByteDance"></span>
         </div>
 
-         <!-- text-align: center; -->
-        <div class="list-item musics" data-category="musics", style="line-height: 2;">
-          
-          <div class="musics description" data-category="musics">My favorite singer is "Liang Bo", and I would be delighted to recommend some of his songs to you.</div>
-          <!-- YouTube 视频的容器 -->
-          <div id="player1"></div>
-          <div id="player2"></div>
-          <div id="player3"></div>
-
-          <!-- 引入 YouTube iframe API -->
-          <script src="https://www.youtube.com/iframe_api"></script>
-
-          <script>
-            // 初始化嵌入式播放器
-            function onYouTubeIframeAPIReady() {
-              // 初始化第一个播放器
-              new YT.Player('player1', {
-                videoId: 'ORN1rFN7fgE',
-                width: 865,
-                height: 486.5,
-                playerVars: {
-                  // 可以根据需要自定义播放器参数
-                },
-                events: {
-                  // 可以根据需要添加其他事件回调函数
-                }
-              });
-
-              // 初始化第二个播放器
-              new YT.Player('player2', {
-                videoId: 'Psr28JFrx_s',
-                width: 865,
-                height: 486.5,
-                playerVars: {
-                  // 可以根据需要自定义播放器参数
-                },
-                events: {
-                  // 可以根据需要添加其他事件回调函数
-                }
-              });
-
-              // 初始化第二个播放器
-              new YT.Player('player3', {
-                videoId: 'HVC57LA6D2s',
-                width: 865,
-                height: 486.5,
-                playerVars: {
-                  // 可以根据需要自定义播放器参数
-                },
-                events: {
-                  // 可以根据需要添加其他事件回调函数
-                }
-              });
-            }
-          </script>
-
+        <!-- Music -->
+        <div class="list-item musics" data-category="musics">
+          <p>My favorite singer is "Liang Bo", and I would be delighted to recommend some of his songs to you.</p>
+          <iframe src="https://www.youtube.com/embed/ORN1rFN7fgE" title="梁博《日落大道》" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <iframe src="https://www.youtube.com/embed/Psr28JFrx_s" title="梁博《灵魂歌手》" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <iframe src="https://www.youtube.com/embed/HVC57LA6D2s" title="梁博《黑夜中》" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
-
 
       </div>
     </div>
 
-    <div style="display: flex; justify-content: center; align-items: center;">
-      <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=Bn9pVxFGShdH7pt15hsIwqrVRHubquqUXSjkht-pK3A&amp;cl=ffffff&amp;w=250"></script>
-    </div>
     <script>
+      // Tabs: show the section that matches the selected button and remember the choice.
+      var buttons = document.querySelectorAll('#filters .button');
+      var sections = document.querySelectorAll('.grid > .list-item');
 
-      // Isotope grid.
-      var $grid = $('.grid').isotope({
-        itemSelector: '.list-item',
-        layoutMode: 'fitRows',
-        transitionDuration: 0,
-        stagger: 10,
-        initLayout: false,
-        getSortData: {
-          name: '.name',
-          symbol: '.symbol',
-          number: '.number parseInt',
-          category: '[data-category]',
-          weight: function( itemElem ) {
-            var weight = $( itemElem ).find('.weight').text();
-            return parseFloat( weight.replace( /[\(\)]/g, '') );
-          }
-        }
-      });
+      function show(filter) {
+        buttons.forEach(function (button) {
+          var selected = button.dataset.filter === filter;
+          button.classList.toggle('is-checked', selected);
+          button.setAttribute('aria-pressed', selected);
+        });
+        sections.forEach(function (section) {
+          section.hidden = !section.matches(filter);
+        });
+      }
 
-      // Bind filter button click.
-      $('#filters').on( 'click', 'button', function() {
-        var filterValue = $( this ).attr('data-filter');
-        localStorage.setItem('filterValue', filterValue);
-        $grid.isotope({ filter: filterValue });
-      });
-
-      // Change is-checked class on buttons.
-      $('.button-group').each( function( i, buttonGroup ) {
-        var $buttonGroup = $( buttonGroup );
-        $buttonGroup.on( 'click', 'button', function() {
-          $buttonGroup.find('.is-checked').removeClass('is-checked');
-          $( this ).addClass('is-checked');
+      buttons.forEach(function (button) {
+        button.addEventListener('click', function () {
+          show(button.dataset.filter);
+          try { localStorage.setItem('filterValue', button.dataset.filter); } catch (e) {}
         });
       });
 
-      function update_isotope() {
-        // Retrieve cached button click.
-        var defaultFilterValue = localStorage.getItem('filterValue');
-        if (defaultFilterValue == null) {
-          defaultFilterValue = ".highlight"
-        }
-        $grid.isotope({ filter: defaultFilterValue });
-        var buttons = document.getElementsByClassName("button");
-        for (var currButton of buttons) {
-          if (currButton.getAttribute('data-filter') == defaultFilterValue) {
-            currButton.classList.add('is-checked');
-          } else {
-            currButton.classList.remove('is-checked');
-          }
-        }
-      }
-
-      function toggle_bio() {
-        var x = document.getElementById("more-bio");
-        if (x.style.display === "none") {
-          x.style.display = "block";
-        } else {
-          x.style.display = "none";
-        }
-      }
-
-      function toggle_highlights() {
-        var x = document.getElementById("main-highlights");
-        var y = document.getElementById("more-highlights");
-        var b = document.getElementById("toggle_highlights_button")
-        if (y.style.display === "none") {
-          x.style.display = "none";
-          y.style.display = "block";
-          b.innerHTML = "Show less"
-          update_isotope();
-        } else {
-          x.style.display = "block";
-          y.style.display = "none";
-          b.innerHTML = "Show more"
-          update_isotope();
-        }
-      }
-
-      update_isotope();
-
+      var saved = null;
+      try { saved = localStorage.getItem('filterValue'); } catch (e) {}
+      var known = Array.prototype.some.call(buttons, function (button) { return button.dataset.filter === saved; });
+      show(known ? saved : '.highlight');
     </script>
+
+    <div class="visitor-map">
+      <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=Bn9pVxFGShdH7pt15hsIwqrVRHubquqUXSjkht-pK3A&amp;cl=d3d9e0&amp;co=ffffff&amp;ct=69717d&amp;w=250"></script>
+    </div>
   </body>
 </html>

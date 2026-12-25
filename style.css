@@ -45,29 +45,48 @@ table {
 }
 
 /**************************************************/
+/* Colors and shared sizes. */
 
-#body{
+:root {
+  --ink: #1c1a23;             /* titles and body text */
+  --muted: #69717d;           /* dates, authors, venues, inactive tabs */
+  --link: rgb(20, 110, 190);
+  --note: #b0413a;            /* paper highlights */
+  --bar: #bcd4ea;             /* thin line beside each year's papers */
+  --line: #e6e8ec;            /* hairlines */
+  --date-col: 5.25em;         /* left column shared by dates and years */
+}
+
+#body {
   font-family: 'Asap', roboto, sans-serif;
   font-size: 1em;
-  line-height: 1.5em;
-  color: #150c21;
+  line-height: 1.625;
+  color: var(--ink);
 }
 
 #main {
-  width: 54em;
-  margin: 0px auto;
-  position: relative;
+  max-width: 54em;
   min-height: 100vh;
+  margin: 0 auto;
+  padding: 0 1.5em;
 }
 
 a {
+  color: var(--link);
   text-decoration: none;
-  color: rgb(20, 110, 190);
 }
 
 a:hover {
-  text-decoration: none;
-  border-bottom: 1px solid rgb(20, 110, 190);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
 i {
@@ -80,177 +99,259 @@ b {
 
 h1 {
   font-size: 2.4em;
-  line-height: 3em;
   font-weight: 500;
+  line-height: 1.2;
+}
+
+h2,
+h3 {
+  font-weight: 500;
+}
+
+p,
+h3 {
+  text-wrap: pretty;          /* avoid leaving a single word on the last line */
 }
 
 /**************************************************/
 /* Profile image and description. */
 
 #intro {
-  padding-top: 6em;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20em;
+  column-gap: 3em;
+  padding-top: 5em;
+}
+
+#intro h1 {
+  grid-column: 1 / -1;
+  margin-bottom: 0.6em;
+}
+
+#intro-text p + p {
+  margin-top: 1em;
+}
+
+#intro-text .profile-links {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5em;
+  margin-top: 1.25em;
 }
 
-#intro-text-name {
-  width: 40em;
-  float: left;
-
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.6;
+#intro-text .email {
+  margin-top: 0.125em;
+  color: var(--muted);
 }
 
-#intro-text {
-  width: 40em;
-  float: left;
+.email span {
+  white-space: nowrap;
 }
-
-/*#intro-image {
-  margin: 7.5em 0 0 2em;
-  width: 23em;
-  height: 14.2em;
-  float: left;
-  overflow: hidden;
-  border-radius: 1em;
-}
-
-#intro-image img {
-  width: 20em;
-}*/
 
 #intro-image {
-  margin: 8.75em 0 0 2em;
-  width: 25em;
-  height: 15em;
-  float: left;
+  align-self: center;         /* centered beside the text */
+  aspect-ratio: 4 / 3;
   overflow: hidden;
-  border-radius: 1em;
-  position: relative;   /* 新增 */
+  border-radius: 0.75em;
 }
 
 #intro-image img {
-  position: absolute;
-  top: 0;
-  left: 0;
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-
-  transition: opacity 0.4s ease, transform 0.6s ease; /* 加在这里 */
+  transition: transform 0.6s ease;
 }
 
 #intro-image:hover img {
-  transform: scale(1.1);
-}
-
-/* 默认图 */
-.img-default {
-  opacity: 1;
-  transition: opacity 0.4s ease;
-}
-
-/* hover 图 */
-.img-hover {
-  opacity: 0;
-  transition: opacity 0.4s ease;
-}
-
-#intro-image:hover .img-hover {
-  opacity: 1;
-}
-
-#intro-image:hover .img-default {
-  opacity: 0;
+  transform: scale(1.04);
 }
 
 /**************************************************/
 /* Section buttons. */
 
-#menu {
+.button-group {
   display: flex;
-}
-
-.menu-item {
-  float: left;
-  margin-right: 2em;
-}
-
-h2 {
-  font-size: 1.6em;
-  line-height: 2.4em;
-  margin-top: 0.5em;
-  color: #a0a8b0;
-}
-
-.selected h2 {
-  color: #150c21;
+  flex-wrap: wrap;
+  gap: 0 1.9em;
+  margin-top: 3em;
+  border-bottom: 1px solid var(--line);
 }
 
 .button {
-  display: inline-block;
-  cursor: pointer;
+  margin-bottom: -1px;
+  padding: 0.35em 0 0.6em;
   border: none;
+  border-bottom: 2px solid transparent;
   background: none;
-  color: #a0a8b0;
-  font-size: 1.6em;
-  line-height: 2.4em;
-  margin-top: 0.5em;
-  margin-right: 1em;
-  float: left;
-  padding: 0;
+  color: var(--muted);
+  font: inherit;
+  font-size: 1.1em;
+  font-weight: 500;
+  line-height: 1.4;
+  cursor: pointer;
 }
 
 .button:hover {
-  color: #150c21;
+  color: var(--ink);
 }
 
-.button:active,
 .button.is-checked {
-  color: #150c21;
-}
-
-.button-group:after {
-  content: '';
-  display: block;
-  clear: both;
+  color: var(--ink);
+  border-bottom-color: var(--ink);
 }
 
 /**************************************************/
-/* Isotope grid list of items. */
+/* Sections, one per button. */
 
 .grid {
-  padding-bottom: 6em;
+  padding: 1.5em 0 5em;
 }
 
-/* clear fix */
-.grid:after {
-  content: '';
+.list-item[hidden] {
+  display: none;
+}
+
+/* Dated rows: the date sits in the left column and long entries wrap beside it. */
+.highlight,
+.awards,
+.pinned {
+  padding-left: var(--date-col);
+}
+
+p.date,
+p.year {
+  display: inline-block;
+  width: calc(var(--date-col) - 0.24em);   /* 0.24em is the space typed after the date */
+  margin: 0.375em 0 0 calc(-1 * var(--date-col));
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/**************************************************/
+/* Publications: years in the left column; a thin line runs down the papers of each year. */
+
+.publication {
+  display: grid;
+  grid-template-columns: var(--date-col) minmax(0, 1fr);
+  align-items: baseline;
+}
+
+.pinned {
+  grid-column: 1 / -1;
+  margin-bottom: 1.75em;
+  padding-bottom: 1.5em;
+  border-bottom: 1px solid var(--line);
+}
+
+.pinned h2 {
+  margin-left: calc(-1 * var(--date-col));
+}
+
+.pub-year {
+  grid-column: 1;
+}
+
+.pub {
+  grid-column: 2;
+  padding-left: 1.25em;
+  border-left: 2px solid var(--bar);
+}
+
+.pub + .pub {
+  padding-top: 1.25em;        /* space between papers, with the line running through */
+}
+
+.pub ~ .pub-year,
+.pub ~ .pub-year + .pub {
+  margin-top: 2em;            /* the line breaks between years */
+}
+
+.pub h3 a {
+  color: var(--ink);
+}
+
+.pub h3 a:hover {
+  color: var(--link);
+  text-decoration: none;
+}
+
+.pub p {
+  font-size: 0.9375em;
+}
+
+.authors,
+.venue {
+  color: var(--muted);
+}
+
+.authors b {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.venue {
+  font-style: italic;
+}
+
+.venue b {
+  font-weight: 600;
+}
+
+.note,
+.note a {
+  color: var(--note);
+}
+
+.links a {
+  margin-right: 1.1em;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.links a:hover {
+  text-decoration-thickness: 2px;
+}
+
+/**************************************************/
+/* Collaborator logos. */
+
+.coll {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3em;
+  align-items: center;
+  justify-items: center;
+  padding: 1.5em 0;
+}
+
+.coll img {
   display: block;
-  clear: both;
+  max-width: 100%;
+  height: auto;
 }
 
-.description {
-  margin-bottom: 1em;
+/**************************************************/
+/* Music: one large video, two smaller ones below. */
+
+.musics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25em;
 }
 
-.list-item {
+.musics p,
+.musics iframe:first-of-type {
+  grid-column: 1 / -1;
+}
+
+.musics iframe {
   width: 100%;
-  line-height: 1em;
-  margin-top: 1em;
-}
-
-.list-item p.date {
-  display: inline-block;
-  width: 4em;
-  color: #a0a8b0;
-}
-
-.list-item p.year {
-  display: inline-block;
-  width: 2.5em;
-  color: #a0a8b0;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 0.5em;
+  background: #f3f4f6;
 }
 
 /**************************************************/
@@ -287,75 +388,7 @@ h2 {
 }
 
 /**************************************************/
-/* Buttons for showing more or less highlights. */
-
-.toggle-button {
-  margin-top: 2em;
-}
-
-.toggle-button a {
-  color: #a0a8b0;
-}
-
-.toggle-button a:hover {
-  color: rgb(20, 110, 190);
-}
-
-/**************************************************/
-/* Publication details (thumbnail media, title, and description). */
-
-.thumbnail {
-/*  width: 21%;*/
-  width: 18%;
-  float: left;
-  margin-right: 2%;
-}
-
-.thumbnail:hover {
-  border-bottom: none;
-}
-
-.thumbnail img {
-  margin-top: 0.4em;
-  border-radius: 5px;
-  width: 100%;
-  height: 100%;
-}
-
-.thumbnail video {
-  margin-top: 0.4em;
-  border-radius: 5px;
-  width: 100%;
-  height: 100%;
-}
-
-h3 {
-  font-size: 1em;
-  line-height: 1.5em;
-}
-
-h3 a {
-  color: #150c21;
-}
-
-h3 a:hover {
-  color: rgb(20, 110, 190);
-}
-
-.publication {
-  margin-bottom: 0.5em;
-}
-
-.publication p {
-  font-size: 1em;
-  line-height: 1.5em;
-  color: #a0a8b0;
-}
-
-.project-description {
-  width: 100%;
-  float: left;
-}
+/* Animated notice, for the commented-out line above the section buttons. */
 
 @keyframes pulseText {
   0% {
@@ -380,11 +413,68 @@ h3 a:hover {
 }
 
 /**************************************************/
-/* Subtle footer at the bottom of the page. */
+/* Visitor map at the bottom of the page. */
 
-#footer {
-  color: #a0a8b0;
-  position: absolute;
-  bottom: 0;
-  line-height: 2.5em;
+.visitor-map {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 2em;
+}
+
+/**************************************************/
+/* Phones and narrow windows. */
+
+@media (max-width: 48em) {
+  :root {
+    --date-col: 4.5em;
+  }
+
+  #intro {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 2.5em;
+  }
+
+  #intro-image {
+    order: 1;
+    margin: 0 0 1.5em;
+  }
+
+  #intro-text {
+    order: 2;
+  }
+
+  .button-group {
+    column-gap: 1.4em;
+    margin-top: 2em;
+  }
+
+  .button {
+    font-size: 1em;
+  }
+
+  .publication {
+    display: block;
+  }
+
+  .pub-year {
+    margin-bottom: 0.4em;
+    font-size: 1.1em;
+  }
+
+  .pub ~ .pub-year + .pub {
+    margin-top: 0;
+  }
+
+  .pub {
+    padding-left: 1em;
+  }
+
+  .coll {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.25em 1.5em;
+  }
+
+  .musics {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
